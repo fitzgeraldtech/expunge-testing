@@ -1,0 +1,11 @@
+# Virtual disk images (large files)
+drives/*.qcow2
+drives/*.img
+drives/*.raw
+
+# Test logs
+logs/
+
+# Temporary files
+*.log
+*.tmp
